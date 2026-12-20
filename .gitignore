@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+config.json
+data/candidate_profile.json
+data/browser_profile/
+data/cursor_handoff/
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "llm": {
+    "provider": "cursor",
+    "model": "",
+    "base_url": "",
+    "api_key_env": ""
+  },
+  "profile_path": "data/candidate_profile.json",
+  "browser_profile_dir": "data/browser_profile",
+  "headless": false
+}

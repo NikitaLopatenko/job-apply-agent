@@ -1,0 +1,25 @@
+{
+  "name": "",
+  "email": "",
+  "phone": "",
+  "location": "",
+  "links": [],
+  "education": [
+    {
+      "school": "",
+      "degree": "",
+      "dates": "",
+      "details": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "",
+      "title": "",
+      "dates": "",
+      "details": ""
+    }
+  ],
+  "skills": [],
+  "notes": ""
+}
